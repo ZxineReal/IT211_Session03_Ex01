@@ -18,6 +18,7 @@ Web Service là một công cụ mạnh mẽ giúp các hệ thống độc lậ
 
 ## Câu 3: 
 XML:
+```
 <?xml version="1.0" encoding="UTF-8"?>
 <sinhvien>
   <maso>SV001</maso>
@@ -28,6 +29,7 @@ XML:
     <diem_so>9.0</diem_so>
   </diem>
 </sinhvien>
+```
 ## Câu 4:
 1. Nhẹ hơn, dung lượng nhỏ hơn: JSON ít ký tự thừa (không có thẻ đóng/mở, ít cú pháp hơn XML). Điều này giúp giảm băng thông mạng và thời gian truyền tải, đặc biệt hữu ích với ứng dụng di động hoặc IoT.
 2. Xử lý nhanh hơn trên JavaScript / lập trình Web: JSON là một tập con của JavaScript, có thể được parse trực tiếp bằng JSON.parse() mà không cần thư viện DOM phức tạp như XML (XML DOM). Trên nhiều ngôn ngữ khác (Python, Java, C#), xử lý JSON cũng đơn giản và hiệu suất cao hơn.
